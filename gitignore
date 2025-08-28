@@ -1,0 +1,54 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+.env
+.venv/
+env/
+venv/
+
+# macOS
+.DS_Store
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Logs
+*.log
+
+# Compiled source
+*.class
+*.o
+*.so
+*.dll
+*.exe
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Archives
+*.zip
+*.tar.gz
+*.rar
+
+# Others
+dist/
+build/
+coverage/
+*.swp
+*.bak
+*.tmp
